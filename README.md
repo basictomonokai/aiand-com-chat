@@ -39,7 +39,6 @@ Lightweight Web Chat UI for aiand.com API (Vanilla JS &amp; PHP) / PHP共有サ�
 
 ### 1. 設置
 Webサーバー上の任意のディレクトリに `index.html` と `proxy.php` を配置します。
-また、本 README で使用しているスクリーンショット画像を表示する場合は、同ディレクトリに `screenshot.png` として画像を配置してください。
 
 ### 2. アクセスと設定
 1. ブラウザで設置先の `index.html` にアクセスします。
